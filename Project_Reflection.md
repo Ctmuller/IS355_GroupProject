@@ -55,6 +55,7 @@ The planned split was very different. The project plan said work would be distri
 - **Waiting on individual input.** Some parts could only be written by a specific member, such as each person's university backup approach. These stayed incomplete until that member contributed, which held up finishing the section.
 - **Lack of follow-up when work wasn't done.** The plan said members would speak up if they could not complete a task, but there was no agreed process for what to do when someone simply did not respond.
 - **Technical details that took longer than expected.** Matching specifications across AWS and Azure took several attempts because the calculators use different names and default settings (for example, Windows instead of Linux, the wrong VM size, or a Savings Plan instead of On-Demand pricing). Keeping the network design, risk assessment, and diagram consistent as each one changed also took several rounds of corrections.
+- Not communicating as a group as much as we should have. Would have helped out organizing who should have done what, instead of just doing whatever is available/ or needs to be completed. 
 
 ## 5. Recommended Techniques for Future Group Projects
 
@@ -76,6 +77,6 @@ The planned split was very different. The project plan said work would be distri
 | Colin Muller | Set up the GitHub repository and README; wrote the project plan; wrote the network design (assumptions, requirements, addressing, traffic rules, equipment, design justifications); built the AWS pricing estimates and wrote the Cloud Services section; wrote the risk assessment and security controls; formatted and reviewed the full report; wrote the reflection | [25]% |
 | Collin Morris | Created the network diagram. Built the Azure pricing estimates, Wrote their own university work backup approach (Cloud Services, Section 3) [add anything else] | [25]% |
 | Kairi Thomas | Wrote their own university work backup approach (Cloud Services, Section 3) [add anything else] | [25]% |
-| Mohammad Abukhdeir | [ ] | [25]% |
+| Mohammad Abukhdeir | Added to Reflection (section 4) Reviewed work before submission date.| [25]% |
 
 *Contributions can be verified in the repository's GitHub commit history.*
