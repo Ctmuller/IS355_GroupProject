@@ -1,90 +1,73 @@
-# Project Reflection and Contributions (Draft v0.1)
+# Project Reflection and Contributions
 
 **IS355 Networking and Cyber Security — Colin Muller, Collin Morris, Kairi Thomas, Mohammad Abukhdeir**
 
-> **Status: ROUGH DRAFT.** Sections 1–4 are drafted for group review. Section 5 (individual contributions) needs each member to fill in or confirm their own entry. Items in `[brackets]` still need to be completed.
+> **Status: ROUGH DRAFT.** Items in `[brackets]` need to be completed or confirmed by the group before submission.
 
-GitHub repository: https://github.com/Ctmuller/IS355_GroupProject/tree/main
+## 1. How We Worked as a Group
 
----
+At the start of the project we set up a shared GitHub repository and agreed on a [communication plan](Project_Plan.md): group text messaging for day-to-day updates, and meetings during our scheduled class/tutorial time. We also created a week-by-week timeline covering the network design, cloud services, risk assessment, and final review.
 
-## 1. Project Overview
+In practice, most coordination happened through the group chat and during class time. Work was divided by report section rather than by individual tasks, and members were expected to commit their sections to the repository as they completed them.
 
-Our group designed a network for a small manufacturing company with an attached factory and office building. The project had three main parts:
+[Edit to describe how the group actually worked — e.g., how often you met, whether meetings happened as planned, how decisions were made.]
 
-1. **[Network Design](Project_Draft.md):** a collapsed-core network with seven VLANs (management, office, factory OT, cameras, servers, staff Wi-Fi, and guest Wi-Fi), a `54.x.x.x` addressing scheme based on a group member's student ID, inter-VLAN traffic rules, and a recommended equipment list.
-2. **[Cloud Services](Cloud_Services.md):** pricing a Linux web server and an encrypted backup server on AWS and Azure, recommending Azure ($1,785.20/year vs. $2,015.04/year for AWS), and comparing local, encrypted cloud, and unencrypted cloud backups.
-3. **[Security Risk Assessment](Risk_Assessment.md):** identifying nine key assets, scoring ten risks by likelihood and impact, and selecting eight controls mapped to the NIST CSF 2.0, CIS Controls v8, and the Essential Eight.
+## 2. Actual Split of Tasks
 
----
+| Task / Section | Main Contributor(s) | Supporting / Review |
+|---|---|---|
+| GitHub repository setup and project plan | [ ] | [ ] |
+| Network design: assumptions and requirements | [ ] | [ ] |
+| IP addressing, VLANs, and traffic rules | [ ] | [ ] |
+| Network diagram (diagrams.net and Mermaid) | [ ] | [ ] |
+| Recommended equipment | [ ] | [ ] |
+| Cloud pricing: AWS estimate | [ ] | [ ] |
+| Cloud pricing: Azure estimate | [ ] | [ ] |
+| Provider recommendation and backup strategy comparison | [ ] | [ ] |
+| University work backup approaches | Each member (own entry) | — |
+| Risk assessment: assets, threats, and risk register | [ ] | [ ] |
+| Security controls and network design changes | [ ] | [ ] |
+| Report formatting, linking, and final review | [ ] | [ ] |
+| Project reflection | [ ] | [ ] |
 
-## 2. What Went Well
+[Briefly explain any difference between the planned and actual split — e.g., tasks that were reassigned or picked up by other members.]
 
-**The design sections connect to each other.** The risk assessment did not stay a separate document. Several controls changed the network design itself: we added a log server / SIEM (`54.10.50.40`), a factory jump host (`54.10.10.50`), deny-by-default ACLs on the core switch, immutable cloud backup storage, and a web application firewall. These changes appear in the addressing table, traffic rules, equipment list, and diagram, so the final design reflects the security work rather than coming before it.
+## 3. What Worked Well
 
-**Protecting the factory network was a clear priority.** Separating factory equipment (VLAN 30) from office devices, and requiring all engineering and contractor access to go through one monitored jump host, addressed what we saw as the most serious operational risk: malware or misuse stopping production.
+- **A shared repository as the single source of truth.** Keeping every section, diagram, and pricing export in one GitHub repository meant everyone could see the latest version, and the commit history showed what had changed.
+- **Splitting the report into separate Markdown files.** Each section had its own file, which made it easier to work on different parts at the same time without overwriting each other's work.
+- **A written timeline.** The project plan gave us clear target weeks for each task, which made it obvious when the project was falling behind.
+- **Building on earlier sections.** Because the network design was finished first, the cloud and risk assessment sections could refer to specific VLANs, addresses, and devices, and the security controls fed back into the design.
 
-**Using real pricing tools made the cloud comparison concrete.** Exporting the AWS and Azure calculator estimates gave us evidence for every number in the comparison. It also showed us that cost differences come from storage and data transfer pricing, not compute, which we would not have guessed beforehand.
+## 4. Issues We Encountered
 
-**GitHub and Markdown worked well for a technical report.** Keeping each section in its own file made the report easier to organize, and features like Mermaid diagrams let the network diagram render directly in the repository alongside the editable diagrams.net source.
+- **Uneven contributions.** The work was not split as evenly as the project plan intended. [Describe honestly and professionally — e.g., "A large share of the design, pricing, and risk assessment work was completed by one or two members."] This put more pressure on some members and made it harder to keep to the timeline.
+- **Tasks slipping past their planned week.** Several tasks were completed later than scheduled, which reduced the time available for group review before deadlines.
+- **Waiting on individual input.** Some sections, such as each member's university backup approach, could not be finished until every member contributed their part.
+- **Irregular commits.** The specification expects regular commits from all members, but commits were concentrated among [some members / near deadlines]. [Edit as appropriate.]
+- **Informal communication.** The group chat worked for quick questions, but decisions and task assignments made there were easy to lose track of.
 
----
+## 5. Recommended Techniques for Future Group Projects
 
-## 3. Challenges
+| Technique | Problem It Solves / How It Helps |
+|---|---|
+| **Assign a named owner and due date to every task in Week 1**, using GitHub Issues or a shared task board | Prevents tasks from being "everyone's job" and therefore no one's. Each person knows exactly what they are responsible for, and the group can see who is behind. |
+| **Set internal deadlines several days before the real deadline** | Leaves time for review and for other members to cover work if someone falls behind, instead of discovering gaps the night before submission. |
+| **Short weekly check-ins with a written summary** (what I did, what I'm doing next, what I'm blocked on) | Makes progress and problems visible early. A written record in the repository or chat avoids confusion about what was agreed. |
+| **Agree on a team charter covering expectations and what happens if someone doesn't contribute** | Sets expectations at the start and gives the group a fair, agreed process for raising issues (e.g., reassigning work or contacting the instructor) rather than one person silently covering for others. |
+| **Commit small and often, at least weekly** | Keeps the repository up to date, reduces merge conflicts, and creates an accurate record of each member's contribution. |
+| **Peer review each section before it is marked complete** (e.g., using pull requests) | Every section is checked by at least one other person, which improves quality and ensures all members understand the whole project, not just their own part. |
+| **Pair less experienced members with more experienced ones on technical tasks** | Spreads knowledge across the group so work isn't concentrated with the person who already knows the tool or topic, and helps everyone build skills. |
 
-**Working within the addressing requirement.** The project required the first octet to match a student ID (`54`), which is a public range rather than an RFC 1918 private range. We kept the requirement but noted in the design that a real deployment would use private addressing.
+## 6. Statement of Contributions
 
-**Making assumptions without full requirements.** The specification did not give exact device counts, camera numbers, or building layouts, so we had to document assumptions (A1–A10) and base equipment choices on them. Some decisions, such as access point placement and NVR storage, would need a site survey in practice.
+> Each member should confirm their own entry. Stated contributions should be consistent with the GitHub commit history.
 
-**Getting equivalent specifications across providers.** AWS and Azure name and package their services differently (for example, AWS st1 volumes vs. Azure Standard HDD), so matching specifications for a fair comparison took more research than expected.
-
-**Group coordination.** [Draft — edit as the group agrees.] Keeping contributions balanced and on schedule was harder than our [Project Plan](Project_Plan.md) anticipated. Several tasks were completed later than the planned week, and some sections (such as the backup approaches in Cloud Services Section 3) waited on input from individual members.
-
----
-
-## 4. Lessons Learned
-
-- **Security should shape the design from the start.** Several controls required architecture changes. Running the risk assessment earlier would have reduced rework in the network design.
-- **Segmentation only works with enforced rules.** VLANs separate traffic, but the ACLs and default-deny policy are what actually stop a compromised device from reaching other systems.
-- **Small pricing details add up.** Free outbound bandwidth and cheaper HDD storage made Azure about 11% cheaper even though compute cost was identical.
-- **Backups need to be both off-site and protected.** Encryption protects confidentiality, immutability protects against ransomware, and the 3-2-1 rule protects against site-wide disasters.
-- **Regular, small commits are easier to manage than large uploads.** [Edit based on the group's actual experience.]
-
-### What We Would Do Differently
-
-- Assign a clear owner to each section in Week 4 and check progress at each weekly meeting.
-- Start the risk assessment alongside the network design instead of after it.
-- Set internal deadlines a few days before each project milestone to leave time for group review.
-
----
-
-## 5. Individual Contributions
-
-> Each member should write or confirm their own entry. Contributions should match the GitHub commit history.
-
-### Colin Muller
-
-[List sections and tasks completed — for example: repository setup, network design draft, IP addressing and VLAN plan, network diagram, AWS/Azure pricing and recommendation, risk assessment, report formatting and linking.]
-
-### Collin Morris
-
-[List sections and tasks completed — for example: university work backup approach (Cloud Services Section 3), review of report sections.]
-
-### Kairi Thomas
-
-[List sections and tasks completed — for example: university work backup approach (Cloud Services Section 3), review of report sections.]
-
-### Mohammad Abukhdeir
-
-[List sections and tasks completed.]
-
-### Contribution Summary
-
-| Member | Main Contributions | Approximate Share |
+| Member | Contributions | Approximate Share |
 |---|---|---|
 | Colin Muller | [ ] | [ ]% |
 | Collin Morris | [ ] | [ ]% |
 | Kairi Thomas | [ ] | [ ]% |
 | Mohammad Abukhdeir | [ ] | [ ]% |
 
-*All group members have reviewed and agree with this contribution statement.* [Confirm before final submission.]
+*All group members have reviewed and agree with this statement of contributions.* [Confirm before final submission.]
