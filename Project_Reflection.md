@@ -21,7 +21,7 @@ We used an AI assistant (Claude) to help structure sections, check our work agai
 ## 2. Actual Split of Tasks
 
 | Task / Section | Main Contributor(s) |
-|---|---|---|
+|---|---|
 | GitHub repository setup and README | Colin Muller | — |
 | Project plan, communication plan, and timeline | Colin Muller | — |
 | Network design: assumptions and requirements | Colin Muller | — |
