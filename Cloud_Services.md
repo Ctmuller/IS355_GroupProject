@@ -2,7 +2,6 @@
 
 **IS355 Networking and Cyber Security — Colin Muller, Collin Morris, Kairi Thomas, Mohammad Abukhdeir**
 
-> **Status: NEARLY COMPLETE.** AWS and Azure pricing, the provider recommendation, and the backup strategy comparison are complete. Still needed: ( the Azure public estimate link (linked to excel and picture) (Section 1.3) and each member's backup approach (Section 3).
 
 ## 1. Pricing for Cloud Services
 
