@@ -20,21 +20,21 @@ We used an AI assistant (Claude) to help structure sections, check our work agai
 
 ## 2. Actual Split of Tasks
 
-| Task / Section | Main Contributor(s) |
-|---|---|
-| GitHub repository setup and README | Colin Muller | — |
-| Project plan, communication plan, and timeline | Colin Muller | — |
-| Network design: assumptions and requirements | Colin Muller | — |
-| IP addressing, VLANs, and traffic rules | Colin Muller | — |
-| Network diagram (diagrams.net and Mermaid) | Colin Muller | — |
-| Recommended equipment | Colin Muller | — |
-| Cloud pricing: AWS and Azure estimates and exports | Colin Muller | — |
-| Provider recommendation and backup strategy comparison | Colin Muller | — |
-| University work backup approaches | Each member wrote their own entry | — |
-| Risk assessment: assets, threats, vulnerabilities, and risk register | Colin Muller | — |
-| Security controls and network design changes | Colin Muller | — |
-| Report formatting, linking, and final review | Colin Muller | — |
-| Project reflection | Colin Muller | [Group review] |
+| Task / Section | Colin Muller | Collin Morris |
+|---|:---:|:---:|
+| GitHub repository setup and README | ✓ | ✓ |
+| Project plan, communication plan, and timeline | ✓ | ✓ |
+| Network design: assumptions and requirements | ✓ | ✓ |
+| IP addressing, VLANs, and traffic rules | ✓ | ✓ |
+| Network diagram (diagrams.net and Mermaid) | ✓ | ✓ |
+| Recommended equipment | ✓ | ✓ |
+| Cloud pricing: AWS and Azure estimates and exports | ✓ | ✓ |
+| Provider recommendation and backup strategy comparison | ✓ | ✓ |
+| University work backup approaches | ✓ | ✓ |
+| Risk assessment: assets, threats, vulnerabilities, and risk register | ✓ | ✓ |
+| Security controls and network design changes | ✓ | ✓ |
+| Report formatting, linking, and final review | ✓ | ✓ |
+| Project reflection | ✓ | ✓ |
 
 The planned split was very different. The project plan said work would be distributed as evenly as possible and that every member would review and contribute to each major task. That did not happen. Because tasks were never assigned to named people, work that nobody had claimed was picked up by whoever was available, and it was usually the same person.
 
