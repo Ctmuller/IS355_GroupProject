@@ -2,72 +2,80 @@
 
 **IS355 Networking and Cyber Security — Colin Muller, Collin Morris, Kairi Thomas, Mohammad Abukhdeir**
 
-> **Status: ROUGH DRAFT.** Items in `[brackets]` need to be completed or confirmed by the group before submission.
-
 ## 1. How We Worked as a Group
 
-At the start of the project we set up a shared GitHub repository and agreed on a [communication plan](Project_Plan.md): group text messaging for day-to-day updates, and meetings during our scheduled class/tutorial time. We also created a week-by-week timeline covering the network design, cloud services, risk assessment, and final review.
+At the start of the project we formed our group, created a shared GitHub repository, and wrote a [Project Plan](Project_Plan.md). The plan set out a communication method (a group text chat for quick updates), meetings during our scheduled class/tutorial time, a week-by-week timeline from Week 4 to the final submission, and the expectation that every member would make regular, identifiable commits.
 
-In practice, most coordination happened through the group chat and during class time. Work was divided by report section rather than by individual tasks, and members were expected to commit their sections to the repository as they completed them.
+In practice, the project did not run the way the plan described. The plan said work would be split evenly and assigned at weekly meetings, but specific tasks were never formally assigned to named members. As a result, most of the work was done by one member (Colin Muller), who set up the repository and wrote the majority of each report section. Other members contributed individual parts, mainly their own entries in the university work backup section of [Cloud Services](Cloud_Services.md).
 
-[Edit to describe how the group actually worked — e.g., how often you met, whether meetings happened as planned, how decisions were made.]
+The work was completed in roughly the order of the project tasks:
+
+1. **Project plan (Week 4):** communication plan, timeline, and GitHub contribution expectations.
+2. **Network design (Weeks 5–8):** assumptions and requirements, VLAN and IP addressing scheme, traffic rules, equipment list, and the network diagram, submitted as the Project Draft.
+3. **Cloud services (Weeks 9–10):** building matching AWS and Azure estimates in each provider's pricing calculator, exporting the results, recommending a provider, and comparing backup strategies.
+4. **Risk assessment (Weeks 11–12):** assets, threats and vulnerabilities, risk register, security controls, and changes to the network design.
+5. **Review and reflection (Week 13 onward):** fixing inconsistencies between sections, broken links, and missing files.
+
+We used an AI assistant (Claude) to help structure sections, check our work against the project specification, and find inconsistencies between files. This is acknowledged in the references of each section where it was used.
 
 ## 2. Actual Split of Tasks
 
-| Task / Section | Main Contributor(s) | Supporting / Review |
+| Task / Section | Main Contributor(s) |
 |---|---|---|
-| GitHub repository setup and project plan | [ ] | [ ] |
-| Network design: assumptions and requirements | [ ] | [ ] |
-| IP addressing, VLANs, and traffic rules | [ ] | [ ] |
-| Network diagram (diagrams.net and Mermaid) | [ ] | [ ] |
-| Recommended equipment | [ ] | [ ] |
-| Cloud pricing: AWS estimate | [ ] | [ ] |
-| Cloud pricing: Azure estimate | [ ] | [ ] |
-| Provider recommendation and backup strategy comparison | [ ] | [ ] |
-| University work backup approaches | Each member (own entry) | — |
-| Risk assessment: assets, threats, and risk register | [ ] | [ ] |
-| Security controls and network design changes | [ ] | [ ] |
-| Report formatting, linking, and final review | [ ] | [ ] |
-| Project reflection | [ ] | [ ] |
+| GitHub repository setup and README | Colin Muller | — |
+| Project plan, communication plan, and timeline | Colin Muller | — |
+| Network design: assumptions and requirements | Colin Muller | — |
+| IP addressing, VLANs, and traffic rules | Colin Muller | — |
+| Network diagram (diagrams.net and Mermaid) | Colin Muller | — |
+| Recommended equipment | Colin Muller | — |
+| Cloud pricing: AWS and Azure estimates and exports | Colin Muller | — |
+| Provider recommendation and backup strategy comparison | Colin Muller | — |
+| University work backup approaches | Each member wrote their own entry | — |
+| Risk assessment: assets, threats, vulnerabilities, and risk register | Colin Muller | — |
+| Security controls and network design changes | Colin Muller | — |
+| Report formatting, linking, and final review | Colin Muller | — |
+| Project reflection | Colin Muller | [Group review] |
 
-[Briefly explain any difference between the planned and actual split — e.g., tasks that were reassigned or picked up by other members.]
+The planned split was very different. The project plan said work would be distributed as evenly as possible and that every member would review and contribute to each major task. That did not happen. Because tasks were never assigned to named people, work that nobody had claimed was picked up by whoever was available, and it was usually the same person.
 
 ## 3. What Worked Well
 
-- **A shared repository as the single source of truth.** Keeping every section, diagram, and pricing export in one GitHub repository meant everyone could see the latest version, and the commit history showed what had changed.
-- **Splitting the report into separate Markdown files.** Each section had its own file, which made it easier to work on different parts at the same time without overwriting each other's work.
-- **A written timeline.** The project plan gave us clear target weeks for each task, which made it obvious when the project was falling behind.
-- **Building on earlier sections.** Because the network design was finished first, the cloud and risk assessment sections could refer to specific VLANs, addresses, and devices, and the security controls fed back into the design.
+- **A shared repository as the single source of truth.** Every section, diagram, and pricing export lived in one GitHub repository. Anyone could see the latest version, and the commit history recorded who changed what.
+- **Separate Markdown files for each section.** Splitting the report into files (network design, cloud services, risk assessment, plan, reflection) made the work easier to organize and let members add their parts, such as backup approaches, without touching other sections.
+- **A written timeline.** Even though we fell behind, the timeline made it clear which tasks were overdue. For example, the cloud pricing was about a week behind schedule, so it could be prioritized.
+- **Building each section on the previous one.** Because the network design was finished first, the cloud and risk assessment sections could refer to specific VLANs, addresses, and devices. The security controls then fed back into the design: a SIEM, a factory jump host, deny-by-default ACLs, immutable backups, and a web application firewall were added to the network.
+- **Checking work against the specification.** Regularly comparing the repository to the specification caught problems such as broken image links, an Azure instance size that did not match the exported estimate, and IP addresses that did not match our addressing scheme.
 
 ## 4. Issues We Encountered
 
-- **Uneven contributions.** The work was not split as evenly as the project plan intended. [Describe honestly and professionally — e.g., "A large share of the design, pricing, and risk assessment work was completed by one or two members."] This put more pressure on some members and made it harder to keep to the timeline.
-- **Tasks slipping past their planned week.** Several tasks were completed later than scheduled, which reduced the time available for group review before deadlines.
-- **Waiting on individual input.** Some sections, such as each member's university backup approach, could not be finished until every member contributed their part.
-- **Irregular commits.** The specification expects regular commits from all members, but commits were concentrated among [some members / near deadlines]. [Edit as appropriate.]
-- **Informal communication.** The group chat worked for quick questions, but decisions and task assignments made there were easy to lose track of.
+- **Uneven contributions.** Most of the design, pricing, risk assessment, and report work was completed by one member. This contradicts the specification's expectation that contributions be "about the same." It also meant the project depended on one person's availability.
+- **No named task owners.** The project plan said tasks would be "discussed and updated during weekly group meetings," but this never turned into a written list of who was responsible for what. Without clear ownership, nobody was accountable for unclaimed work.
+- **Irregular commits from some members.** The specification requires frequent commits from all members. Commits were concentrated with one member. [Confirm against the commit history before submitting.]
+- **Tasks slipping past their planned week.** Several tasks, including the cloud pricing, finished later than the timeline planned, leaving less time for review.
+- **Waiting on individual input.** Some parts could only be written by a specific member, such as each person's university backup approach. These stayed incomplete until that member contributed, which held up finishing the section.
+- **Lack of follow-up when work wasn't done.** The plan said members would speak up if they could not complete a task, but there was no agreed process for what to do when someone simply did not respond.
+- **Technical details that took longer than expected.** Matching specifications across AWS and Azure took several attempts because the calculators use different names and default settings (for example, Windows instead of Linux, the wrong VM size, or a Savings Plan instead of On-Demand pricing). Keeping the network design, risk assessment, and diagram consistent as each one changed also took several rounds of corrections.
 
 ## 5. Recommended Techniques for Future Group Projects
 
 | Technique | Problem It Solves / How It Helps |
 |---|---|
-| **Assign a named owner and due date to every task in Week 1**, using GitHub Issues or a shared task board | Prevents tasks from being "everyone's job" and therefore no one's. Each person knows exactly what they are responsible for, and the group can see who is behind. |
-| **Set internal deadlines several days before the real deadline** | Leaves time for review and for other members to cover work if someone falls behind, instead of discovering gaps the night before submission. |
-| **Short weekly check-ins with a written summary** (what I did, what I'm doing next, what I'm blocked on) | Makes progress and problems visible early. A written record in the repository or chat avoids confusion about what was agreed. |
-| **Agree on a team charter covering expectations and what happens if someone doesn't contribute** | Sets expectations at the start and gives the group a fair, agreed process for raising issues (e.g., reassigning work or contacting the instructor) rather than one person silently covering for others. |
-| **Commit small and often, at least weekly** | Keeps the repository up to date, reduces merge conflicts, and creates an accurate record of each member's contribution. |
-| **Peer review each section before it is marked complete** (e.g., using pull requests) | Every section is checked by at least one other person, which improves quality and ensures all members understand the whole project, not just their own part. |
-| **Pair less experienced members with more experienced ones on technical tasks** | Spreads knowledge across the group so work isn't concentrated with the person who already knows the tool or topic, and helps everyone build skills. |
+| **Assign a named owner and due date to every task in Week 1**, using GitHub Issues or a shared task board | Our biggest problem was that tasks belonged to "the group," so in practice they belonged to whoever picked them up. A named owner makes each person accountable and makes it obvious who is behind. |
+| **Write a short team charter** that says what happens if someone misses a deadline (e.g., a reminder, then reassignment, then contacting the instructor by a set point) | We had no agreed response when members did not contribute, so the gap was quietly covered instead of raised. A charter makes escalation fair and expected rather than personal. |
+| **Set internal deadlines several days before the real deadline** | Leaves time for review and for reassigning work if someone falls behind, instead of discovering missing parts close to submission. |
+| **Weekly written check-ins** (what I did, what I'm doing next, what I'm blocked on), posted in the repository or chat | Makes progress and problems visible early. A written record is harder to lose than a group-chat message and gives an honest record of who is contributing. |
+| **Commit small and often, at least weekly, from each member's own account** | Keeps the repository current, avoids conflicts, and creates an accurate contribution record. This matters for grading, because contributions are measured partly by commits. |
+| **Require peer review of each section before it is marked complete** (e.g., using pull requests) | Gets every member reading and understanding the whole project, catches inconsistencies between sections earlier, and gives less active members a concrete, low-barrier way to contribute. |
+| **Track requirements in a checklist taken from the specification** | Several gaps, such as missing files and broken links, were only found late. A checklist reviewed weekly would catch them while they are still easy to fix. |
+| **Use AI tools for checking and structure, and acknowledge them** | An AI assistant was useful for comparing our work against the specification and finding inconsistencies. Its output still had to be verified against real sources (such as the pricing calculators), and it must be referenced as the specification requires. |
 
 ## 6. Statement of Contributions
 
-> Each member should confirm their own entry. Stated contributions should be consistent with the GitHub commit history.
-
 | Member | Contributions | Approximate Share |
 |---|---|---|
-| Colin Muller | [ ] | [ ]% |
-| Collin Morris | [ ] | [ ]% |
-| Kairi Thomas | [ ] | [ ]% |
+| Colin Muller | Set up the GitHub repository and README; wrote the project plan; wrote the network design (assumptions, requirements, addressing, traffic rules, equipment, design justifications) and created the network diagram; built the AWS and Azure pricing estimates and wrote the Cloud Services section; wrote the risk assessment and security controls; formatted and reviewed the full report; wrote the reflection | [ ]% |
+| Collin Morris | Wrote their own university work backup approach (Cloud Services, Section 3) [add anything else] | [ ]% |
+| Kairi Thomas | Wrote their own university work backup approach (Cloud Services, Section 3) [add anything else] | [ ]% |
 | Mohammad Abukhdeir | [ ] | [ ]% |
 
-*All group members have reviewed and agree with this statement of contributions.* [Confirm before final submission.]
+*Contributions can be verified in the repository's GitHub commit history.*
