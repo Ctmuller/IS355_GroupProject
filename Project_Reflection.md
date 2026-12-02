@@ -73,8 +73,8 @@ The planned split was very different. The project plan said work would be distri
 
 | Member | Contributions | Approximate Share |
 |---|---|---|
-| Colin Muller | Set up the GitHub repository and README; wrote the project plan; wrote the network design (assumptions, requirements, addressing, traffic rules, equipment, design justifications) and created the network diagram; built the AWS pricing estimates and wrote the Cloud Services section; wrote the risk assessment and security controls; formatted and reviewed the full report; wrote the reflection | [25]% |
-| Collin Morris | Built the Azure pricing estimatesWrote their own university work backup approach (Cloud Services, Section 3) [add anything else] | [25]% |
+| Colin Muller | Set up the GitHub repository and README; wrote the project plan; wrote the network design (assumptions, requirements, addressing, traffic rules, equipment, design justifications); built the AWS pricing estimates and wrote the Cloud Services section; wrote the risk assessment and security controls; formatted and reviewed the full report; wrote the reflection | [25]% |
+| Collin Morris | Created the network diagram. Built the Azure pricing estimates, Wrote their own university work backup approach (Cloud Services, Section 3) [add anything else] | [25]% |
 | Kairi Thomas | Wrote their own university work backup approach (Cloud Services, Section 3) [add anything else] | [25]% |
 | Mohammad Abukhdeir | [ ] | [25]% |
 
