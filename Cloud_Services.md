@@ -148,11 +148,12 @@ The company's important files (technical designs, high-resolution product images
 
 ### Mohammad Abukhdeir
 
-**Tools/services:** [ ]
+**Tools/services:** Google Docs, Google Drive, Cloud Storage 
 
-**How it works:** [ ]
+I use Google Drive and Google Docs to save and back up my university work, including assignments, class notes, and group projects. My files are automatically saved to the cloud, allowing me to access them from any device with an internet connection. Google Docs also allows me to recover previous versions of my work if I accidentally delete or change something.
 
-**If my computer were stolen:** [ ]
+
+If my computer were stolen: I would still be able to access my university work by signing into my Google account on another device. Since my files are saved in the cloud, I would not lose any work that had been backed up. I would also change my password and sign out of my account on the stolen computer to protect my personal information.
 
 ## References
 
