@@ -18,6 +18,12 @@ Network design, cloud services analysis, and cybersecurity risk assessment for a
 
 Editable source: [network-architecture.drawio](diagrams/network-architecture.drawio)
 
+## Risk Assessment: TVA Matrix
+
+![TVA Matrix](diagrams/TVAMatrix.png)
+
+Full risk assessment worksheet: [Risk_Assessment.xlsx](diagrams/Risk_Assessment.xlsx)
+
 ---
 
 [Next: 1. Project Plan →](Project_Plan.md)
