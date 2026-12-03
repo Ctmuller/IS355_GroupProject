@@ -3,6 +3,10 @@
 
 **IS355 Networking and Cyber Security — Colin Muller, Collin Morris, Kairi Thomas, Mohammad Abukhdeir**
 
+**Report sections:** [Home](readme.md) · [1. Project Plan](Project_Plan.md) · **2. Network Design** · [3. Cloud Services](Cloud_Services.md) · [4. Risk Assessment and Controls](Risk_Assessment.md) · [5. Reflection and Contributions](Project_Reflection.md)
+
+---
+
 This section presents the proposed network design for the manufacturing company described in the Project Specification. Where the specification does not give exact figures, device counts and equipment models are based on the assumptions below.
 
 ## 1. Assumptions
@@ -414,3 +418,16 @@ The selected architecture also supports the installation of additional access sw
 Security is incorporated through VLAN segmentation, ACLs, guest network isolation, restricted management access, and perimeter firewall protection.
 
 These design decisions provide a foundation for the formal risk assessment. The risk assessment added a log server / SIEM, a factory jump host, and a cloud web application firewall to the design; see [Risk Assessment and Controls](Risk_Assessment.md), Section 6.
+
+## References
+
+- Cisco Systems. *Catalyst 9300 Series Switches Data Sheet*. https://www.cisco.com/c/en/us/products/switches/catalyst-9300-series-switches/
+- Cisco Systems. *Catalyst 9200 Series Switches*. https://www.cisco.com/c/en/us/products/switches/catalyst-9200-series-switches/
+- Cisco Systems. *Catalyst IE3300 Rugged Series*. https://www.cisco.com/c/en/us/products/switches/catalyst-ie3300-rugged-series/
+- Fortinet. *FortiGate 100F Series Data Sheet*. https://www.fortinet.com/products/next-generation-firewall
+- Rekhter, Y. et al. (1996). *RFC 1918: Address Allocation for Private Internets*. https://www.rfc-editor.org/rfc/rfc1918
+- Anthropic. *Claude* (AI assistant), used to help structure this section and check it against the Project Specification.
+
+---
+
+[← Previous: 1. Project Plan](Project_Plan.md) | [Home](readme.md) | [Next: 3. Cloud Services →](Cloud_Services.md)
