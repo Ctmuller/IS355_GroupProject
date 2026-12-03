@@ -10,31 +10,30 @@
 
 This assessment covers the manufacturing company's proposed network: the on-site office and factory, the seven VLANs in our network design, and the cloud-hosted web and backup servers.
 
-We followed a simple qualitative approach based on NIST SP 800-30:
+We followed the threat–vulnerability–asset (TVA) worksheet process. The full worksheet is in [Risk_Assessment.xlsx](diagrams/Risk_Assessment.xlsx), and every score in it is calculated by formula.
 
-1. Identify and classify the important assets.
-2. Identify the threats and vulnerabilities that affect each asset.
-3. Score each risk by **likelihood** and **impact**.
-4. Select security controls for the highest risks and map them to the NIST Cybersecurity Framework (CSF) 2.0 and the CIS Critical Security Controls v8.
+1. **Assets:** identify and classify the important assets, score each one from 1 to 5 against four weighted criteria (production impact 30%, confidentiality/IP impact 30%, financial and recovery cost 20%, reputation 20%), and rank them by asset value (weighted score × 20, giving 0–100).
+2. **Threats:** identify the threats, score each one by likelihood (1–5) × severity (1–5), and rank them.
+3. **Vulnerabilities:** for each threat–asset pair, list the specific vulnerabilities in our network and estimate their likelihood (0.1–1.0), the percentage already mitigated by our network design, and the percentage of uncertainty in the estimate.
+4. **TVA matrix:** place the ranked threats against the ranked assets and record the vulnerabilities in each cell.
+5. **Risk ranking:** score each vulnerability and rank them. The highest risks drive the controls in Section 5, which are mapped to the NIST Cybersecurity Framework (CSF) 2.0, the CIS Critical Security Controls v8, and the ACSC Essential Eight.
 
-### Scoring Scale
+### Risk Formula
 
-| Score | Likelihood | Impact |
-|---|---|---|
-| 1 | Rare — very unlikely in the next year | Minimal — little effect on operations |
-| 2 | Unlikely | Minor — short disruption, easily recovered |
-| 3 | Possible | Moderate — noticeable disruption or data exposure |
-| 4 | Likely | Major — production stops or sensitive data is exposed |
-| 5 | Almost certain | Severe — extended shutdown, major financial or IP loss |
+**Risk = (Asset Value × Likelihood) − (Asset Value × Likelihood × % Mitigated) + (Asset Value × Likelihood × % Uncertainty)**
 
-**Risk score = Likelihood × Impact**
-
-| Score | Risk Level |
+| Risk Score | Risk Level |
 |---|---|
-| 1–5 | Low |
-| 6–11 | Medium |
-| 12–19 | High |
-| 20–25 | Critical |
+| 58 or more | Critical |
+| 40–57.9 | High |
+| 20–39.9 | Medium |
+| Below 20 | Low |
+
+### TVA Matrix
+
+![TVA Matrix](diagrams/TVAMatrix.png)
+
+*Screenshot of the TVAMatrix sheet in [Risk_Assessment.xlsx](diagrams/Risk_Assessment.xlsx). The top grid lists the vulnerability IDs for each threat–asset pair; the bottom grid shows the highest risk score in each cell. The full description of each vulnerability (V01–V24) is on the Vulnerabilities sheet.*
 
 ---
 
@@ -53,6 +52,8 @@ We followed a simple qualitative approach based on NIST SP 800-30:
 | A9 | Office computers and laptops | VLAN 20 / VLAN 60 | Internal | Medium | Confidentiality, Integrity |
 
 **Classification levels:** Public (anyone), Internal (all employees), Confidential (specific roles), Restricted (small named group; exposure causes serious harm).
+
+Asset values and ranks are calculated on the Assets sheet of the workbook. The three most valuable assets are A1 engineering designs (84), A3 factory PLCs and HMIs (80), and A4 Active Directory (76).
 
 ---
 
@@ -74,26 +75,28 @@ We followed a simple qualitative approach based on NIST SP 800-30:
 
 ## 4. Risk Register
 
-| Risk ID | Risk Description | Assets | L | I | Score | Level |
-|---|---|---|---|---|---|---|
-| R1 | Ransomware delivered by phishing encrypts the file server and on-network backups | A1, A2, A6, A9 | 4 | 5 | 20 | **Critical** |
-| R2 | Employee credentials stolen by phishing and used to access email, VPN, or file shares | A2, A4, A9 | 4 | 4 | 16 | **High** |
-| R3 | Malware spreads from an office device to factory PLCs/HMIs, stopping production | A3 | 3 | 5 | 15 | **High** |
-| R4 | Unpatched vulnerability in the firewall or switches is exploited remotely | A5 | 3 | 5 | 15 | **High** |
-| R5 | Engineering designs stolen by an insider or competitor | A1 | 3 | 5 | 15 | **High** |
-| R6 | Firewall or core switch fails, or power is lost, causing a site-wide outage | A3, A5 | 3 | 4 | 12 | **High** |
-| R7 | Contractor remote access misused to change PLC programs | A3 | 2 | 5 | 10 | Medium |
-| R8 | IP camera compromised and used as a foothold, or footage tampered with | A7 | 3 | 3 | 9 | Medium |
-| R9 | Public website defaced or compromised through an outdated CMS | A8 | 3 | 3 | 9 | Medium |
-| R10 | Guest Wi-Fi user bypasses isolation and reaches internal VLANs | A9 | 2 | 3 | 6 | Medium |
+Each risk below groups related vulnerabilities from the workbook. Its score is the highest TVA risk score among those vulnerabilities.
 
-**Highest risks:** R1 (ransomware) is the only Critical risk. R2 to R6 are High and are the focus of the controls in Section 5.
+| Risk ID | Risk Description | Assets | Vulnerabilities | TVA Risk Score | Level |
+|---|---|---|---|---|---|
+| R1 | Ransomware delivered by phishing encrypts the file server and on-network backups | A1, A2, A4, A6, A9 | V01–V05 | 60.5 | **Critical** |
+| R2 | Employee credentials stolen by phishing and used to access email, VPN, or file shares | A2, A4, A9 | V06, V07, V08, V11 | 60.8 | **Critical** |
+| R3 | Malware spreads from an office device to factory PLCs/HMIs, stopping production | A3 | V16 | 28.8 | Medium |
+| R4 | Unpatched vulnerability in the firewall or switches is exploited remotely | A5 | V13, V14 | 36.5 | Medium |
+| R5 | Engineering designs stolen by an insider or competitor | A1 | V09, V10 | 55.4 | **High** |
+| R6 | Firewall or core switch fails, or power is lost, causing a site-wide outage | A3, A5 | V23, V24 | 43.2 | **High** |
+| R7 | Contractor or insider misuse changes PLC programs | A3 | V12, V17 | 32.0 | Medium |
+| R8 | IP camera compromised and used as a foothold, or footage tampered with | A7 | V18, V19, V20 | 19.2 | Low |
+| R9 | Public website defaced or compromised through an outdated CMS | A8 | V21, V22 | 21.6 | Medium |
+| R10 | Guest Wi-Fi user bypasses isolation and reaches internal VLANs | A9 | V15 | 10.1 | Low |
+
+**Highest risks:** R2 (stolen credentials) and R1 (ransomware) are Critical. R5 (theft of engineering designs) and R6 (site-wide outage) are High. R3 and R4 score lower than they otherwise would because our network design already mitigates them (VLAN segmentation for R3, a separate management VLAN for R4), but they remain important because they affect the two highest-value operational assets.
 
 ---
 
 ## 5. Security Controls
 
-Controls were chosen to reduce the Critical and High risks first. Each one maps to the NIST CSF 2.0, the CIS Critical Security Controls v8, and, where applicable, the ACSC Essential Eight.
+Controls were chosen to reduce the Critical and High risks first. The Controls sheet of the workbook lists every vulnerability each control treats. Each one maps to the NIST CSF 2.0, the CIS Critical Security Controls v8, and, where applicable, the ACSC Essential Eight.
 
 | ID | Control | Risks Addressed | NIST CSF 2.0 | CIS Controls v8 | Essential Eight |
 |---|---|---|---|---|---|
@@ -126,14 +129,16 @@ Controls were chosen to reduce the Critical and High risks first. Each one maps 
 
 ### Residual Risk
 
-| Risk ID | Original Score | Controls Applied | Residual L | Residual I | Residual Score | Residual Level |
-|---|---|---|---|---|---|---|
-| R1 | 20 | C1, C2, C6, C8 | 2 | 3 | 6 | Medium |
-| R2 | 16 | C1, C5, C6, C7 | 2 | 3 | 6 | Medium |
-| R3 | 15 | C3, C5, C8 | 2 | 4 | 8 | Medium |
-| R4 | 15 | C4, C5 | 2 | 4 | 8 | Medium |
-| R5 | 15 | C2, C5, C7 | 2 | 4 | 8 | Medium |
-| R6 | 12 | UPS (already in design) | 2 | 4 | 8 | Medium |
+Residual risk is estimated by recalculating the TVA score for the highest-scoring vulnerability in each risk, with the percentage mitigated raised to reflect the recommended controls.
+
+| Risk ID | Original TVA Score | Controls Applied | % Mitigated (before → after) | Residual Score | Residual Level |
+|---|---|---|---|---|---|
+| R1 | 60.5 | C1, C2, C6, C8 | 20% → 70% | 26.9 | Medium |
+| R2 | 60.8 | C1, C5, C6, C7 | 10% → 70% | 24.3 | Medium |
+| R5 | 55.4 | C2, C5, C7 | 10% → 60% | 30.2 | Medium |
+| R6 | 43.2 | UPS (already in design) | 20% → 40% | 33.6 | Medium |
+| R4 | 36.5 | C4, C5 | 30% → 70% | 18.2 | Low |
+| R3 | 28.8 | C3, C5, C8 | 50% → 80% | 14.4 | Low |
 
 R6 is mainly an availability risk. The UPS in our design covers short power outages. A second internet connection and redundant firewall would reduce it further but add cost, which is listed as a future recommendation.
 
