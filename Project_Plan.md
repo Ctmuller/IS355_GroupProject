@@ -81,4 +81,4 @@ The group will use GitHub throughout the entire project to track progress and ma
 
 ---
 
-[← Previous: Home](readme.md)| [Next: 2. Network Design →](Project_Draft.md)
+[← Previous: Home](readme.md)  | [Next: 2. Network Design →](Project_Draft.md)
