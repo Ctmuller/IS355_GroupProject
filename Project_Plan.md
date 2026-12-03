@@ -1,6 +1,10 @@
 # IS355 Project Plan 
 ## By Colin Muller, Collin Morris, Kairi Thomas and Mohammad Abukhdeir 
 
+**Report sections:** [Home](readme.md) · **1. Project Plan** · [2. Network Design](Project_Draft.md) · [3. Cloud Services](Cloud_Services.md) · [4. Risk Assessment and Controls](Risk_Assessment.md) · [5. Reflection and Contributions](Project_Reflection.md)
+
+---
+
 ## Group and GitHub Repository
 
 Our project group has been formed, and a shared GitHub repository has been created for the IS355 Networking and Cyber Security project.
@@ -13,9 +17,7 @@ All group members will contribute regularly to the repository throughout the pro
 
 The group will communicate primarily through **group text messaging** for quick updates, questions, and coordination.
 
-We will meet **twice each week**:
-
-- **During our scheduled class/tutorial time** to discuss progress and work on project tasks.
+We will meet **once each week, during our scheduled class/tutorial time**, to discuss progress and work on project tasks.
 
 Additional meetings may be arranged when necessary, especially before major project deadlines.
 
@@ -43,11 +45,24 @@ All group members are expected to communicate if they are unable to complete an 
 
 ## Work Allocation
 
-Although individual group members may take the lead on particular sections, all members will review and contribute to each major project task.
+*Task leads were added in Week 13 to record who led each section.* Each section has a lead who is responsible for making sure it is finished on time. All members will review and contribute to each major project task, and work will be distributed as evenly as possible.
 
-Work will be distributed as evenly as possible, and each member will maintain regular GitHub activity throughout the project.
+| Task | Lead |
+|------|------|
+| Project plan and GitHub repository | Colin Muller |
+| Assumptions, requirements, IP addressing, and traffic rules | Colin Muller |
+| Network diagram (diagrams.net) | Collin Morris |
+| Recommended equipment | Colin Muller |
+| AWS pricing estimate | Colin Muller |
+| Azure pricing estimate | Collin Morris |
+| Backup strategy comparison | Colin Muller |
+| Personal university backup approach | Each member writes their own |
+| Risk assessment spreadsheet and TVA matrix | Colin Muller |
+| Security controls | Colin Muller |
+| Project reflection | All members |
+| Final review and Moodle submission | Colin Muller |
 
-Specific task assignments will be discussed and updated during weekly group meetings as the project progresses.
+Assignments may be adjusted during weekly meetings as the project progresses.
 
 ---
 
@@ -63,3 +78,7 @@ All group members will:
 - Avoid waiting until immediately before the project deadline to upload work.
 
 The group will use GitHub throughout the entire project to track progress and maintain the final project files.
+
+---
+
+[← Previous: Home](readme.md) | [Home](readme.md) | [Next: 2. Network Design →](Project_Draft.md)
