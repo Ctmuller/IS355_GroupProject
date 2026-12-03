@@ -2,6 +2,8 @@
 
 **IS355 Networking and Cyber Security — Colin Muller, Collin Morris, Kairi Thomas, Mohammad Abukhdeir**
 
+**Report sections:** [Home](readme.md) · [1. Project Plan](Project_Plan.md) · [2. Network Design](Project_Draft.md) · [3. Cloud Services](Cloud_Services.md) · **4. Risk Assessment and Controls** · [5. Reflection and Contributions](Project_Reflection.md)
+
 ---
 
 ## 1. Scope and Method
@@ -146,9 +148,9 @@ Several controls change the network architecture. These changes are included in 
 | Add a log server / SIEM | C5 | VLAN 50 — `54.10.50.40` | Receives logs from the firewall, AD, servers, and EDR |
 | Add a factory jump host | C3, C7 | VLAN 10 — `54.10.10.50` | The only device allowed administrative or engineering access to PLCs and HMIs; contractors reach it through the VPN with MFA |
 | Change inter-VLAN ACLs to deny-by-default | C3 | Core Layer 3 switch | Only traffic listed in the traffic rules table is allowed between VLANs |
-| Enable immutable storage on the cloud backup server | C2 | Cloud backup server | Backups cannot be changed or deleted for 30 days |
-| Add a web application firewall (WAF) | C4 | In front of the cloud web server | Blocks common web attacks while the CMS is being patched |
-| Require MFA on the site-to-site and remote-access VPN | C1 | Firewall | Applies to staff, administrators, and contractors |
+| Add immutable backup storage | C2 | Cloud (Azure Blob Storage with an immutability policy, alongside the backup server) | Backup copies cannot be changed or deleted for 30 days. A disk attached to a VM cannot be made immutable, so this adds a small storage cost not included in the Section 1 estimate of [Cloud Services](Cloud_Services.md) |
+| Add a web application firewall (WAF) | C4 | In front of the cloud web server | Blocks common web attacks while the CMS is being patched; adds a monthly cost not included in the cloud estimate |
+| Require MFA on the remote-access VPN | C1 | Firewall | Applies to staff, administrators, and contractors. The site-to-site VPN to the cloud connects two devices, so it uses certificate authentication instead |
 
 ---
 
@@ -159,3 +161,7 @@ Several controls change the network architecture. These changes are included in 
 - Center for Internet Security. *CIS Critical Security Controls v8*. https://www.cisecurity.org/controls
 - International Society of Automation. *ISA/IEC 62443 Series of Standards*. https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards
 - Anthropic. *Claude* (AI assistant), used to help draft and structure this section.
+
+---
+
+[← Previous: 3. Cloud Services](Cloud_Services.md) | [Home](readme.md) | [Next: 5. Reflection and Contributions →](Project_Reflection.md)
