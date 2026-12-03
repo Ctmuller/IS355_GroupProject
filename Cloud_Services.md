@@ -1,6 +1,10 @@
-# Cloud Services (v0.1)
+# Cloud Services
 
 **IS355 Networking and Cyber Security — Colin Muller, Collin Morris, Kairi Thomas, Mohammad Abukhdeir**
+
+**Report sections:** [Home](readme.md) · [1. Project Plan](Project_Plan.md) · [2. Network Design](Project_Draft.md) · **3. Cloud Services** · [4. Risk Assessment and Controls](Risk_Assessment.md) · [5. Reflection and Contributions](Project_Reflection.md)
+
+---
 
 
 ## 1. Pricing for Cloud Services
@@ -22,7 +26,7 @@ The same or equivalent specifications were selected for both providers so the co
 |---|---|---|---|
 | Region | US East (N. Virginia) | East US | Meets the USA hosting requirement; East Coast region close to the company's customers |
 | Operating system | Linux | Linux (Ubuntu) | Linux is required by the scenario and avoids Windows licensing costs |
-| Instance | t3.medium (2 vCPU, 4 GiB RAM) | B2s (2 vCPU, 4 GiB RAM) | Sufficient for a company website with product pages and images under moderate traffic |
+| Instance | t3.medium (2 vCPU, 4 GiB RAM) | B2ls v2 (2 vCPU, 4 GiB RAM) | Sufficient for a company website with product pages and images under moderate traffic |
 | Pricing model | On-Demand, 730 hours/month | Pay as you go, 730 hours/month | The website must be available 24/7; the same billing model is used on both providers |
 | Storage | 64 GB General Purpose SSD (gp3) | 64 GiB Premium SSD (P6) | SSD storage keeps page and image loading fast |
 | Outbound data transfer | 100 GB/month to Internet | 100 GB/month to Internet | Estimated visitor traffic, including downloads of high-resolution product images |
@@ -33,7 +37,7 @@ The same or equivalent specifications were selected for both providers so the co
 |---|---|---|---|
 | Region | US East (N. Virginia) | East US | Meets the USA hosting requirement; same region as the web server for simpler management |
 | Operating system | Linux | Linux (Ubuntu) | Any OS is allowed; Linux is lower cost, and files arrive already encrypted |
-| Instance | t3.medium (2 vCPU, 4 GiB RAM) | B2s (2 vCPU, 4 GiB RAM) | The server mainly receives and stores files, so it needs little compute power |
+| Instance | t3.medium (2 vCPU, 4 GiB RAM) | B2ls v2 (2 vCPU, 4 GiB RAM) | The server mainly receives and stores files, so it needs little compute power |
 | Pricing model | On-Demand, 730 hours/month | Pay as you go, 730 hours/month | Available whenever scheduled backups run |
 | Storage | 2,048 GB Throughput Optimized HDD (st1) | 2,048 GiB Standard HDD (S40) | Large, low-cost storage for CAD designs and high-resolution images, with room for multiple backup versions |
 | Outbound data transfer | 10 GB/month to Internet | 10 GB/month to Internet | Used only for occasional file restores; inbound backup traffic is free on both providers |
@@ -62,16 +66,17 @@ The same or equivalent specifications were selected for both providers so the co
 | Web Server| $30.37 (B2ls v2 at $0.0416/hr)| $10.21 (64 GiB P6 Premium SSD) | $0.00 (100 GB free tier) | $40.58 |
 | Backup Server| $30.37 (B2ls v2 at $0.0416/hr)| $77.82 (2,048 GiB S40 Standard HDD) | $0.00 (10 GB free tier) | $108.19 |
 
+**Note on Azure data transfer:** Azure's free outbound allowance is 100 GB per month for the whole account, not per server. Our two servers together send about 110 GB per month, so roughly 10 GB would be billed (under $1 per month). This does not change the recommendation.
+
 **Note on pricing model:** On-Demand pricing was used for a fair comparison. The calculator shows that a 1-year Compute Savings Plan would reduce the t3.medium compute cost from $30.37 to $15.04 per month per server, so the company could lower costs by committing to a longer term.
 
 ### 1.3 Evidence of Cloud Pricing Calculators
 
 - AWS estimate export: [AWS_Estimate.csv](diagrams/AWS_Estimate.csv)
-- AWS estimate summary screenshot: [AWS_Estimate_SC](diagrams/AWS_Estimate.png)
+- AWS estimate summary screenshot: [AWS_Estimate.png](diagrams/AWS_Estimate.png)
 - AWS public estimate link: [View AWS estimate](https://calculator.aws/#/estimate?id=1881fd93680bab847ba45aead7e49db160b8f34d)
 - Azure estimate export: [Azure_Estimate.xlsx](diagrams/Azure_Estimate.xlsx)
-- Azure estimate summary screenshot: [Azure_Estimate.png](diagrams/Azure_Estimate.png)
-- Azure public estimate link: Not generated (Full breakdown provided in `Azure_Estimate.xlsx` and `Azure_Estimate.png`)
+- Azure public estimate link: Not generated (full breakdown provided in `Azure_Estimate.xlsx`)
 
 ### 1.4 Recommended Provider
 
@@ -134,31 +139,33 @@ The company's important files (technical designs, high-resolution product images
 
 ### Kairi Thomas
 
-**Tools/services:** [Google Drive, OneDrive, GitHub]
+**Tools/services:** Google Drive, Microsoft OneDrive, GitHub
 
 **How it works:** 
 
-**Google Drive**: is what I use for my google docs, slides, and photos that are related to assignments. I can access all of files for those assignments on each of the apps connected to Google Drive.
+**Google Drive** is what I use for my google docs, slides, and photos that are related to assignments. I can access all of files for those assignments on each of the apps connected to Google Drive.
 
-**OneDrive**: is the what I use for other assignments like Microsoft word, Microsoft Excel, and Microsoft presentation. This program is very useful for me because I work on a windows pc so I can easily access any of the Microsoft files I just describe
+**OneDrive** is what I use for other assignments in Microsoft Word, Excel, and PowerPoint. This is useful because I work on a Windows PC, so I can easily access any of these Microsoft files.
 
-**GitHub**: is a platform that is cloud based, this platform allows for the making of repositories. These repositories are used to store project files. The neat part about GitHub is the collaboration that the platform allows, this means that I can work on a file with other students. GitHub is also great for saving data, I can restore previous versions of the file if I am not comfortable with the current form of the file.  
+**GitHub** is a platform that is cloud based, this platform allows for the making of repositories. These repositories are used to store project files. The neat part about GitHub is the collaboration that the platform allows, this means that I can work on a file with other students. GitHub is also great for saving data, I can restore previous versions of the file if I am not comfortable with the current form of the file.  
 
-**If my computer were stolen:** If my computer was stolen I would only lose the physical hardware. My data across Google Drive, OneDrive, and GitHub would be saved online. This means that I could get a new device and access any data I have on those platforms. I could also activate multi step authentication to protect any of the data and log off of the sessions active on that computer. With this I would also change the passwords for further protection of the data. 
+**If my computer were stolen:** If my computer was stolen I would only lose the physical hardware. My data across Google Drive, OneDrive, and GitHub would be saved online. This means that I could get a new device and access any data I have on those platforms. My accounts are protected with multi-factor authentication, so the thief could not sign in to them. I would also sign out of all sessions active on that computer and change my passwords. 
 
 ### Mohammad Abukhdeir
 
-**Tools/services:** Google Docs, Google Drive, Cloud Storage 
+**Tools/services:** Google Drive and Google Docs (version history)
 
-How it works?
-I use Google Drive and Google Docs to save and back up my university work, including assignments, class notes, and group projects. My files are automatically saved to the cloud, allowing me to access them from any device with an internet connection. Google Docs also allows me to recover previous versions of my work if I accidentally delete or change something.
+**How it works:** I use Google Drive and Google Docs to save and back up my university work, including assignments, class notes, and group projects. My files are automatically saved to the cloud, allowing me to access them from any device with an internet connection. Google Docs also allows me to recover previous versions of my work if I accidentally delete or change something.
 
 
-If my computer were stolen: 
-I would still be able to access my university work by signing into my Google account on another device. Since my files are saved in the cloud, I would not lose any work that had been backed up. I would also change my password and sign out of my account on the stolen computer to protect my personal information.
+**If my computer were stolen:** I would still be able to access my university work by signing into my Google account on another device. Since my files are saved in the cloud, I would not lose any work that had been backed up. I would also change my password and sign out of my account on the stolen computer to protect my personal information.
 
 ## References
 
 - Amazon Web Services. *AWS Pricing Calculator*. https://calculator.aws
 - Microsoft. *Azure Pricing Calculator*. https://azure.microsoft.com/pricing/calculator
 - Anthropic. *Claude* (AI assistant), used to help select comparable specifications, structure this section, and draft the provider recommendation and backup strategy comparison.
+
+---
+
+[← Previous: 2. Network Design](Project_Draft.md) | [Home](readme.md) | [Next: 4. Risk Assessment and Controls →](Risk_Assessment.md)
