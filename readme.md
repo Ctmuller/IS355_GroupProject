@@ -2,6 +2,10 @@
 
 **Authors:** Colin Muller, Collin Morris, Kairi Thomas, Mohammad Abukhdeir
 
+**Report sections:** **Home** · [1. Project Plan](Project_Plan.md) · [2. Network Design](Project_Draft.md) · [3. Cloud Services](Cloud_Services.md) · [4. Risk Assessment and Controls](Risk_Assessment.md) · [5. Reflection and Contributions](Project_Reflection.md)
+
+---
+
 Network design, cloud services analysis, and cybersecurity risk assessment for a small manufacturing company with an attached factory and office building.
 
 ## Report Sections
@@ -17,3 +21,7 @@ Network design, cloud services analysis, and cybersecurity risk assessment for a
 ![Network Architecture](diagrams/network-architecture.png)
 
 Editable source: [network-architecture.drawio](diagrams/network-architecture.drawio)
+
+---
+
+[Next: 1. Project Plan →](Project_Plan.md)
