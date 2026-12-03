@@ -26,20 +26,20 @@ We used an AI assistant (Claude) to help structure sections, check our work agai
 
 | Task / Section | Colin Muller | Collin Morris | Kairi Thomas | Mohammad Abukhdeir |
 |---|:---:|:---:|:---:|:---:|
-| GitHub repository setup and README | ✓ | | | |
-| Project plan, communication plan, and timeline | ✓ | | | |
-| Network design: assumptions and requirements | ✓ | | | |
+| GitHub repository setup and README | ✓ |✓ | | |
+| Project plan, communication plan, and timeline | ✓ |✓ | | |
+| Network design: assumptions and requirements | ✓ | ✓ | | |
 | IP addressing, VLANs, and traffic rules | ✓ | ✓ | | |
 | Network diagram (diagrams.net) | | ✓ | | |
 | Network diagram (Mermaid) | ✓ | | | |
-| Recommended equipment | ✓ | | | |
+| Recommended equipment | ✓ | ✓ | | |
 | Cloud pricing: AWS estimate and export | ✓ | | | |
 | Cloud pricing: Azure estimate and export | | ✓ | | |
-| Provider recommendation and backup strategy comparison | ✓ | | | |
+| Provider recommendation and backup strategy comparison | ✓ | ✓ | | |
 | Own university work backup approach | ✓ | ✓ | ✓ | ✓ |
-| Risk assessment: assets, threats, vulnerabilities, and risk register | ✓ | | | |
-| Security controls and network design changes | ✓ | | | |
-| Report formatting, linking, and final review | ✓ | | | ✓ |
+| Risk assessment: assets, threats, vulnerabilities, and risk register | ✓ | ✓ | | |
+| Security controls and network design changes | ✓ | ✓ | | |
+| Report formatting, linking, and final review | ✓ | ✓ | | ✓ |
 | Project reflection | ✓ | ✓ | | ✓ |
 
 The planned split was very different. The project plan said work would be distributed as evenly as possible and that every member would review and contribute to each major task. That did not happen. Because tasks were never assigned to named people, work that nobody had claimed was picked up by whoever was available, and it was usually the same person.
